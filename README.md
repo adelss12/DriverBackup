@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # 💾 نسخ التعريفات — Windows Driver Toolbox
 
 برنامج ويندوز بواجهة عربية لأخذ نسخة احتياطية من تعريفات الجهاز (كرت الشاشة، الصوت، الشبكة، اللوحة الأم…) واستعادتها بعد تهيئة الويندوز أو عند حدوث مشكلة.
@@ -35,15 +37,7 @@
 
 التشغيل من الكود (يحتاج Python 3 على ويندوز، كمسؤول):
 
+</div>
+
 ```bash
 python driver_toolbox.py
-```
-
-يُبنى ملف EXE تلقائياً على خوادم GitHub كلما تغيّر الكود، باسم رقم الإصدار المكتوب في `APP_VERSION` (ملف `.github/workflows/build-exe.yml`). للبناء يدوياً:
-
-```bash
-pip install pyinstaller
-pyinstaller --onefile --windowed --uac-admin --name DriverToolbox driver_toolbox.py
-```
-
-> الإصدار 3.0 يجمع في برنامج واحد ما كان موزعاً على القائمة الإنجليزية والأداتين المستقلتين وواجهة HTA. الملفات القديمة محفوظة في سجل Git.
